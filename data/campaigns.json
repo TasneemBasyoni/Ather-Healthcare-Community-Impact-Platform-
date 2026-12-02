@@ -1,0 +1,29 @@
+[
+    {
+        "campaign_id": 1,
+        "name": "Blood Donation Day",
+        "campaign_type": "Blood Donation",
+        "date": "2026-10-20",
+        "location": "Benha Hospital",
+        "description": "A community campaign to encourage blood donation and help patients in need.",
+        "volunteers": [2, 3]
+    },
+    {
+        "campaign_id": 2,
+        "name": "Healthy Community",
+        "campaign_type": "Health Awareness",
+        "date": "2026-10-25",
+        "location": "Cairo Hospital",
+        "description": "A health awareness campaign for the local community.",
+        "volunteers": [3]
+    },
+    {
+        "campaign_id": 3,
+        "name": "Alexandria Volunteer Day",
+        "campaign_type": "Volunteering",
+        "date": "2026-11-01",
+        "location": "Alexandria Hospital",
+        "description": "A volunteering event to support healthcare services.",
+        "volunteers": []
+    }
+]

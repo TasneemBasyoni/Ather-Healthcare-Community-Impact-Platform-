@@ -1,0 +1,88 @@
+[
+    {
+        "user_id": 1,
+        "name": "ATHER Admin",
+        "email": "admin@ather.com",
+        "password": "pbkdf2_sha256$600000$2ef597f89557dd26d2050f2851121076$cd66c9b737f92b3d37e56a99c0d5cebff2501dc300b0db7890881aa2c9d30610",
+        "phone": "01000000001",
+        "role": "Admin"
+    },
+    {
+        "user_id": 2,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@ather.com",
+        "password": "pbkdf2_sha256$600000$265981d3fa34dca5123a29a4f06e9284$a655575de859d243f4043b7aff329c3c2c9ecddd17821e95b2836e0151a8e22d",
+        "phone": "01000000002",
+        "role": "Donor",
+        "blood_type": "O+",
+        "points": 100,
+        "donations_count": 1,
+        "national_id": "29001011234567"
+    },
+    {
+        "user_id": 3,
+        "name": "Mona Ali",
+        "email": "mona@ather.com",
+        "password": "12345678",
+        "phone": "01000000003",
+        "role": "Donor",
+        "blood_type": "A+",
+        "points": 180,
+        "donations_count": 0,
+        "national_id": "29002021234568"
+    },
+    {
+        "user_id": 4,
+        "name": "Benha Hospital",
+        "email": "benha@ather.com",
+        "password": "pbkdf2_sha256$600000$abe6e5775ea3c680bd527ab0fb8ec411$4d63ba04a6e2d9afd15972e720b7879f2aea9983a6ec36d2dc491b79525b69dd",
+        "phone": "01000000004",
+        "role": "Hospital",
+        "hospital_name": "Benha Hospital",
+        "address": "Benha, Qalyubia"
+    },
+    {
+        "user_id": 5,
+        "name": "Cairo Hospital",
+        "email": "cairo@ather.com",
+        "password": "12345678",
+        "phone": "01000000005",
+        "role": "Hospital",
+        "hospital_name": "Cairo Hospital",
+        "address": "Cairo, Egypt"
+    },
+    {
+        "user_id": 6,
+        "name": "Alexandria Hospital",
+        "email": "alex@ather.com",
+        "password": "12345678",
+        "phone": "01000000006",
+        "role": "Hospital",
+        "hospital_name": "Alexandria Hospital",
+        "address": "Alexandria, Egypt"
+    },
+    {
+        "user_id": 7,
+        "name": "Radwa Ayman",
+        "email": "radwa@ather.com",
+        "password": "pbkdf2_sha256$600000$6702d16b980ed7e3104db79f49a421ff$b3e9211e1d4d92bb62e5c75293e12076c9862161014240bfd0df55dd4da04972",
+        "phone": "01000984562",
+        "role": "Donor",
+        "blood_type": "AB+",
+        "national_id": "56478934561324",
+        "points": 100,
+        "donations_count": 0
+    },
+    {
+        "user_id": 8,
+        "name": "Habiba Hany",
+        "email": "habiba@ather.com",
+        "password": "pbkdf2_sha256$600000$7c63266977b2c679357b4ae5c6381d71$35aea6955080e1ed00a777efaf121c012416f73d4caa040a064864ff7845b82a",
+        "phone": "01987465382",
+        "role": "Donor",
+        "blood_type": "O+",
+        "national_id": "15384769467387",
+        "points": 50,
+        "donations_count": 0
+    }
+]

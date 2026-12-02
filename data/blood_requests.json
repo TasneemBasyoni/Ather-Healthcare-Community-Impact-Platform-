@@ -1,0 +1,65 @@
+[
+    {
+        "request_id": "R001",
+        "hospital_id": 4,
+        "blood_type": "O+",
+        "units_needed": 2,
+        "request_date": "2026-10-10",
+        "is_emergency": true,
+        "status": "Pending"
+    },
+    {
+        "request_id": "R002",
+        "hospital_id": 5,
+        "blood_type": "A+",
+        "units_needed": 3,
+        "request_date": "2026-10-11",
+        "is_emergency": false,
+        "status": "Pending"
+    },
+    {
+        "request_id": "R003",
+        "hospital_id": 6,
+        "blood_type": "B+",
+        "units_needed": 1,
+        "request_date": "2026-10-11",
+        "is_emergency": true,
+        "status": "Approved"
+    },
+    {
+        "request_id": "R004",
+        "hospital_id": 4,
+        "blood_type": "AB+",
+        "units_needed": 2,
+        "request_date": "2026-10-11",
+        "is_emergency": false,
+        "status": "Fulfilled"
+    },
+    {
+        "request_id": "R005",
+        "hospital_id": 4,
+        "blood_type": "AB+",
+        "units_needed": 3,
+        "request_date": "2026-12-12",
+        "is_emergency": false,
+        "status": "Pending"
+    },
+    {
+        "request_id": "R006",
+        "hospital_id": 4,
+        "blood_type": "O+",
+        "units_needed": 2,
+        "request_date": "2026-11-10",
+        "is_emergency": true,
+        "status": "Pending"
+    },
+    {
+        "request_id": "R007",
+        "hospital_id": 4,
+        "blood_type": "AB+",
+        "units_needed": 5,
+        "request_date": "2026-11-23",
+        "is_emergency": false,
+        "status": "Pending"
+    }
+]

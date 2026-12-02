@@ -1,0 +1,42 @@
+[
+    {
+        "reward_id": 1,
+        "name": "Medical Discount",
+        "description": "A sample discount voucher for medical services.",
+        "points_required": 100,
+        "quantity": 10,
+        "available": true
+    },
+    {
+        "reward_id": 2,
+        "name": "Health Care Kit",
+        "description": "A sample basic healthcare kit.",
+        "points_required": 200,
+        "quantity": 5,
+        "available": true
+    },
+    {
+        "reward_id": 3,
+        "name": "Appreciation Certificate",
+        "description": "A certificate to recognize your community contribution.",
+        "points_required": 50,
+        "quantity": 19,
+        "available": true
+    },
+    {
+        "reward_id": 4,
+        "name": "Wellness Package",
+        "description": "A sample wellness package for active donors.",
+        "points_required": 150,
+        "quantity": 7,
+        "available": true
+    },
+    {
+        "reward_id": "5",
+        "name": "Reusable Water Bottle",
+        "description": "A practical, eco-friendly gift for blood donors that encourages healthy hydration and rewards community impact.",
+        "points_required": 150,
+        "quantity": 9,
+        "available": true
+    }
+]

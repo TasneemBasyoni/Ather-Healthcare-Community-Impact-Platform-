@@ -1,0 +1,26 @@
+[
+    {
+        "redemption_id": 1,
+        "donor_id": 2,
+        "reward_id": 4,
+        "points_used": 150,
+        "redemption_date": "10-11-2026",
+        "status": "Completed"
+    },
+    {
+        "redemption_id": 2,
+        "donor_id": 2,
+        "reward_id": "5",
+        "points_used": 150,
+        "redemption_date": "2026-11-22",
+        "status": "Completed"
+    },
+    {
+        "redemption_id": 3,
+        "donor_id": 8,
+        "reward_id": 3,
+        "points_used": 50,
+        "redemption_date": "2026-10-16",
+        "status": "Completed"
+    }
+]

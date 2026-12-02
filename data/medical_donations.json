@@ -1,0 +1,24 @@
+[
+    {
+        "donation_id": "M001",
+        "donor_id": 2,
+        "hospital_id": "4",
+        "donation_type": "Medical Supplies",
+        "item_name": "First Aid Kit",
+        "quantity": 2,
+        "donation_date": "2026-10-11",
+        "points_earned": 0,
+        "verified": true
+    },
+    {
+        "donation_id": "M002",
+        "donor_id": 2,
+        "hospital_id": "4",
+        "donation_type": "Medical Supplies",
+        "item_name": "bandages and cotton",
+        "quantity": 15,
+        "donation_date": "2026-11-11",
+        "points_earned": 0,
+        "verified": true
+    }
+]

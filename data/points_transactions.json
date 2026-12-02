@@ -1,0 +1,68 @@
+[
+    {
+        "user_id": 2,
+        "source_type": "blood_donation",
+        "source_id": "D001",
+        "points": 100
+    },
+    {
+        "user_id": 3,
+        "source_type": "blood_donation",
+        "source_id": "D002",
+        "points": 100
+    },
+    {
+        "user_id": 2,
+        "source_type": "blood_donation",
+        "source_id": "D003",
+        "points": 100
+    },
+    {
+        "user_id": 2,
+        "source_type": "medical_donation",
+        "source_id": "M001",
+        "points": 50
+    },
+    {
+        "user_id": 2,
+        "source_type": "blood_donation",
+        "source_id": "B005",
+        "points": 100
+    },
+    {
+        "user_id": 2,
+        "source_type": "reward_redemption",
+        "source_id": "1",
+        "points": -150
+    },
+    {
+        "user_id": 2,
+        "source_type": "reward_redemption",
+        "source_id": "2",
+        "points": -150
+    },
+    {
+        "user_id": 2,
+        "source_type": "medical_donation",
+        "source_id": "M002",
+        "points": 50
+    },
+    {
+        "user_id": 7,
+        "source_type": "blood_donation",
+        "source_id": "D004",
+        "points": 100
+    },
+    {
+        "user_id": 8,
+        "source_type": "blood_donation",
+        "source_id": "D005",
+        "points": 100
+    },
+    {
+        "user_id": 8,
+        "source_type": "reward_redemption",
+        "source_id": "3",
+        "points": -50
+    }
+]
